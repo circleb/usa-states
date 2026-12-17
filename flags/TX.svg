@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 900 600">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #00205b;
+      }
+
+      .st1 {
+        fill: #fff;
+      }
+
+      .st2 {
+        fill: #bf0a30;
+      }
+    </style>
+  </defs>
+  <path class="st2" d="M300,298.3h600v301.7H300V298.3Z"/>
+  <path class="st1" d="M300,0h600v300H300V0Z"/>
+  <path class="st0" d="M0,0h300v600H0V0Z"/>
+  <g>
+    <g id="b">
+      <path id="a" class="st1" d="M150,187.5l-34.76,106.99,47.55,15.45"/>
+      <path id="a1" data-name="a" class="st1" d="M150,187.5l34.76,106.99-47.55,15.45"/>
+    </g>
+    <g id="b1" data-name="b">
+      <path id="a2" data-name="a" class="st1" d="M256.99,265.24h-112.5v50"/>
+      <path id="a3" data-name="a" class="st1" d="M256.99,265.24l-91.01,66.12-29.39-40.45"/>
+    </g>
+    <g id="b2" data-name="b">
+      <path id="a4" data-name="a" class="st1" d="M216.13,391.01l-34.77-106.99-47.55,15.45"/>
+      <path id="a5" data-name="a" class="st1" d="M216.13,391.01l-91.02-66.12,29.39-40.45"/>
+    </g>
+    <g id="b3" data-name="b">
+      <path id="a6" data-name="a" class="st1" d="M83.87,391.01l91.02-66.12-29.39-40.45"/>
+      <path id="a7" data-name="a" class="st1" d="M83.87,391.01l34.77-106.99,47.55,15.45"/>
+    </g>
+    <g id="b4" data-name="b">
+      <path id="a8" data-name="a" class="st1" d="M43.01,265.24l91.01,66.12,29.39-40.45"/>
+      <path id="a9" data-name="a" class="st1" d="M43.01,265.24h112.5v50"/>
+    </g>
+  </g>
+</svg>

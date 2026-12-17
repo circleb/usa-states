@@ -4,6 +4,7 @@ var UsaStates = (function () {
             {
                 name: "Alabama",
                 abbreviation: "AL",
+                flag: "flags/AL.svg",
                 territory: false,
                 capital: "Montgomery",
                 contiguous: true
@@ -11,6 +12,7 @@ var UsaStates = (function () {
             {
                 name: "Alaska",
                 abbreviation: "AK",
+                flag: "flags/AK.svg",
                 territory: false,
                 capital: "Juneau",
                 contiguous: false
@@ -18,6 +20,7 @@ var UsaStates = (function () {
             {
                 name: "American Samoa",
                 abbreviation: "AS",
+                flag: "flags/AS.svg",
                 territory: true,
                 capital: "Pago Pago",
                 contiguous: false
@@ -25,6 +28,7 @@ var UsaStates = (function () {
             {
                 name: "Arizona",
                 abbreviation: "AZ",
+                flag: "flags/AZ.svg",
                 territory: false,
                 capital: "Phoenix",
                 contiguous: true
@@ -32,6 +36,7 @@ var UsaStates = (function () {
             {
                 name: "Arkansas",
                 abbreviation: "AR",
+                flag: "flags/AR.svg",
                 territory: false,
                 capital: "Little Rock",
                 contiguous: true
@@ -39,6 +44,7 @@ var UsaStates = (function () {
             {
                 name: "California",
                 abbreviation: "CA",
+                flag: "flags/CA.svg",
                 territory: false,
                 capital: "Sacramento",
                 contiguous: true
@@ -46,6 +52,7 @@ var UsaStates = (function () {
             {
                 name: "Colorado",
                 abbreviation: "CO",
+                flag: "flags/CO.svg",
                 territory: false,
                 capital: "Denver",
                 contiguous: true
@@ -53,6 +60,7 @@ var UsaStates = (function () {
             {
                 name: "Connecticut",
                 abbreviation: "CT",
+                flag: "flags/CT.svg",
                 territory: false,
                 capital: "Hartford",
                 contiguous: true
@@ -60,6 +68,7 @@ var UsaStates = (function () {
             {
                 name: "Delaware",
                 abbreviation: "DE",
+                flag: "flags/DE.svg",
                 territory: false,
                 capital: "Dover",
                 contiguous: true
@@ -67,6 +76,7 @@ var UsaStates = (function () {
             {
                 name: "District Of Columbia",
                 abbreviation: "DC",
+                flag: "flags/DC.svg",
                 territory: false,
                 capital: "",
                 contiguous: true
@@ -74,6 +84,7 @@ var UsaStates = (function () {
             {
                 name: "Federated States Of Micronesia",
                 abbreviation: "FM",
+                flag: "flags/FM.svg",
                 territory: true,
                 capital: "Palikir",
                 contiguous: false
@@ -81,6 +92,7 @@ var UsaStates = (function () {
             {
                 name: "Florida",
                 abbreviation: "FL",
+                flag: "flags/FL.svg",
                 territory: false,
                 capital: "Tallahassee",
                 contiguous: true
@@ -88,6 +100,7 @@ var UsaStates = (function () {
             {
                 name: "Georgia",
                 abbreviation: "GA",
+                flag: "flags/GA.svg",
                 territory: false,
                 capital: "Atlanta",
                 contiguous: true
@@ -95,6 +108,7 @@ var UsaStates = (function () {
             {
                 name: "Guam",
                 abbreviation: "GU",
+                flag: "flags/GU.svg",
                 territory: true,
                 capital: "Hagåtña",
                 contiguous: false
@@ -102,6 +116,7 @@ var UsaStates = (function () {
             {
                 name: "Hawaii",
                 abbreviation: "HI",
+                flag: "flags/HI.svg",
                 territory: false,
                 capital: "Honolulu",
                 contiguous: false
@@ -109,6 +124,7 @@ var UsaStates = (function () {
             {
                 name: "Idaho",
                 abbreviation: "ID",
+                flag: "flags/ID.svg",
                 territory: false,
                 capital: "Boise",
                 contiguous: true
@@ -116,6 +132,7 @@ var UsaStates = (function () {
             {
                 name: "Illinois",
                 abbreviation: "IL",
+                flag: "flags/IL.svg",
                 territory: false,
                 capital: "Springfield",
                 contiguous: true
@@ -123,6 +140,7 @@ var UsaStates = (function () {
             {
                 name: "Indiana",
                 abbreviation: "IN",
+                flag: "flags/IN.svg",
                 territory: false,
                 capital: "Indianapolis",
                 contiguous: true
@@ -130,6 +148,7 @@ var UsaStates = (function () {
             {
                 name: "Iowa",
                 abbreviation: "IA",
+                flag: "flags/IA.svg",
                 territory: false,
                 capital: "Des Moines",
                 contiguous: true
@@ -137,6 +156,7 @@ var UsaStates = (function () {
             {
                 name: "Kansas",
                 abbreviation: "KS",
+                flag: "flags/KS.svg",
                 territory: false,
                 capital: "Topeka",
                 contiguous: true
@@ -144,6 +164,7 @@ var UsaStates = (function () {
             {
                 name: "Kentucky",
                 abbreviation: "KY",
+                flag: "flags/KY.svg",
                 territory: false,
                 capital: "Frankfort",
                 contiguous: true
@@ -151,6 +172,7 @@ var UsaStates = (function () {
             {
                 name: "Louisiana",
                 abbreviation: "LA",
+                flag: "flags/LA.svg",
                 territory: false,
                 capital: "Baton Rouge",
                 contiguous: true
@@ -158,6 +180,7 @@ var UsaStates = (function () {
             {
                 name: "Maine",
                 abbreviation: "ME",
+                flag: "flags/ME.svg",
                 territory: false,
                 capital: "Augusta",
                 contiguous: true
@@ -165,6 +188,7 @@ var UsaStates = (function () {
             {
                 name: "Marshall Islands",
                 abbreviation: "MH",
+                flag: "flags/MH.svg",
                 territory: true,
                 capital: "Majuro",
                 contiguous: false
@@ -172,6 +196,7 @@ var UsaStates = (function () {
             {
                 name: "Maryland",
                 abbreviation: "MD",
+                flag: "flags/MD.svg",
                 territory: false,
                 capital: "Annapolis",
                 contiguous: true
@@ -179,6 +204,7 @@ var UsaStates = (function () {
             {
                 name: "Massachusetts",
                 abbreviation: "MA",
+                flag: "flags/MA.svg",
                 territory: false,
                 capital: "Boston",
                 contiguous: true
@@ -186,6 +212,7 @@ var UsaStates = (function () {
             {
                 name: "Michigan",
                 abbreviation: "MI",
+                flag: "flags/MI.svg",
                 territory: false,
                 capital: "Lansing",
                 contiguous: true
@@ -193,6 +220,7 @@ var UsaStates = (function () {
             {
                 name: "Minnesota",
                 abbreviation: "MN",
+                flag: "flags/MN.svg",
                 territory: false,
                 capital: "Saint Paul",
                 contiguous: true
@@ -200,6 +228,7 @@ var UsaStates = (function () {
             {
                 name: "Mississippi",
                 abbreviation: "MS",
+                flag: "flags/MS.svg",
                 territory: false,
                 capital: "Jackson",
                 contiguous: true
@@ -207,6 +236,7 @@ var UsaStates = (function () {
             {
                 name: "Missouri",
                 abbreviation: "MO",
+                flag: "flags/MO.svg",
                 territory: false,
                 capital: "Jefferson City",
                 contiguous: true
@@ -214,6 +244,7 @@ var UsaStates = (function () {
             {
                 name: "Montana",
                 abbreviation: "MT",
+                flag: "flags/MT.svg",
                 territory: false,
                 capital: "Helena",
                 contiguous: true
@@ -221,6 +252,7 @@ var UsaStates = (function () {
             {
                 name: "Nebraska",
                 abbreviation: "NE",
+                flag: "flags/NE.svg",
                 territory: false,
                 capital: "Lincoln",
                 contiguous: true
@@ -228,6 +260,7 @@ var UsaStates = (function () {
             {
                 name: "Nevada",
                 abbreviation: "NV",
+                flag: "flags/NV.svg",
                 territory: false,
                 capital: "Carson City",
                 contiguous: true
@@ -235,6 +268,7 @@ var UsaStates = (function () {
             {
                 name: "New Hampshire",
                 abbreviation: "NH",
+                flag: "flags/NH.svg",
                 territory: false,
                 capital: "Concord",
                 contiguous: true
@@ -242,6 +276,7 @@ var UsaStates = (function () {
             {
                 name: "New Jersey",
                 abbreviation: "NJ",
+                flag: "flags/NJ.svg",
                 territory: false,
                 capital: "Trenton",
                 contiguous: true
@@ -249,6 +284,7 @@ var UsaStates = (function () {
             {
                 name: "New Mexico",
                 abbreviation: "NM",
+                flag: "flags/NM.svg",
                 territory: false,
                 capital: "Santa Fe",
                 contiguous: true
@@ -256,6 +292,7 @@ var UsaStates = (function () {
             {
                 name: "New York",
                 abbreviation: "NY",
+                flag: "flags/NY.svg",
                 territory: false,
                 capital: "Albany",
                 contiguous: true
@@ -263,6 +300,7 @@ var UsaStates = (function () {
             {
                 name: "North Carolina",
                 abbreviation: "NC",
+                flag: "flags/NC.svg",
                 territory: false,
                 capital: "Raleigh",
                 contiguous: true
@@ -270,6 +308,7 @@ var UsaStates = (function () {
             {
                 name: "North Dakota",
                 abbreviation: "ND",
+                flag: "flags/ND.svg",
                 territory: false,
                 capital: "Bismarck",
                 contiguous: true
@@ -277,6 +316,7 @@ var UsaStates = (function () {
             {
                 name: "Northern Mariana Islands",
                 abbreviation: "MP",
+                flag: "flags/MP.svg",
                 territory: true,
                 capital: "Saipan",
                 contiguous: false
@@ -284,6 +324,7 @@ var UsaStates = (function () {
             {
                 name: "Ohio",
                 abbreviation: "OH",
+                flag: "flags/OH.svg",
                 territory: false,
                 capital: "Columbus",
                 contiguous: true
@@ -291,6 +332,7 @@ var UsaStates = (function () {
             {
                 name: "Oklahoma",
                 abbreviation: "OK",
+                flag: "flags/OK.svg",
                 territory: false,
                 capital: "Oklahoma City",
                 contiguous: true
@@ -298,6 +340,7 @@ var UsaStates = (function () {
             {
                 name: "Oregon",
                 abbreviation: "OR",
+                flag: "flags/OR.svg",
                 territory: false,
                 capital: "Salem",
                 contiguous: true
@@ -305,6 +348,7 @@ var UsaStates = (function () {
             {
                 name: "Palau",
                 abbreviation: "PW",
+                flag: "flags/PW.svg",
                 territory: true,
                 capital: "Ngerulmud",
                 contiguous: false
@@ -312,6 +356,7 @@ var UsaStates = (function () {
             {
                 name: "Pennsylvania",
                 abbreviation: "PA",
+                flag: "flags/PA.svg",
                 territory: false,
                 capital: "Harrisburg",
                 contiguous: true
@@ -319,6 +364,7 @@ var UsaStates = (function () {
             {
                 name: "Puerto Rico",
                 abbreviation: "PR",
+                flag: "flags/PR.svg",
                 territory: true,
                 capital: "San Juan",
                 contiguous: false
@@ -326,6 +372,7 @@ var UsaStates = (function () {
             {
                 name: "Rhode Island",
                 abbreviation: "RI",
+                flag: "flags/RI.svg",
                 territory: false,
                 capital: "Providence",
                 contiguous: true
@@ -333,6 +380,7 @@ var UsaStates = (function () {
             {
                 name: "South Carolina",
                 abbreviation: "SC",
+                flag: "flags/SC.svg",
                 territory: false,
                 capital: "Columbia",
                 contiguous: true
@@ -340,6 +388,7 @@ var UsaStates = (function () {
             {
                 name: "South Dakota",
                 abbreviation: "SD",
+                flag: "flags/SD.svg",
                 territory: false,
                 capital: "Pierre",
                 contiguous: true
@@ -347,6 +396,7 @@ var UsaStates = (function () {
             {
                 name: "Tennessee",
                 abbreviation: "TN",
+                flag: "flags/TN.svg",
                 territory: false,
                 capital: "Nashville",
                 contiguous: true
@@ -354,6 +404,7 @@ var UsaStates = (function () {
             {
                 name: "Texas",
                 abbreviation: "TX",
+                flag: "flags/TX.svg",
                 territory: false,
                 capital: "Austin",
                 contiguous: true
@@ -361,6 +412,7 @@ var UsaStates = (function () {
             {
                 name: "Utah",
                 abbreviation: "UT",
+                flag: "flags/UT.svg",
                 territory: false,
                 capital: "Salt Lake City",
                 contiguous: true
@@ -368,6 +420,7 @@ var UsaStates = (function () {
             {
                 name: "Vermont",
                 abbreviation: "VT",
+                flag: "flags/VT.svg",
                 territory: false,
                 capital: "Montpelier",
                 contiguous: true
@@ -375,6 +428,7 @@ var UsaStates = (function () {
             {
                 name: "Virgin Islands",
                 abbreviation: "VI",
+                flag: "flags/VI.svg",
                 territory: true,
                 capital: "Charlotte Amalie",
                 contiguous: false
@@ -382,6 +436,7 @@ var UsaStates = (function () {
             {
                 name: "Virginia",
                 abbreviation: "VA",
+                flag: "flags/VA.svg",
                 territory: false,
                 capital: "Richmond",
                 contiguous: true
@@ -389,6 +444,7 @@ var UsaStates = (function () {
             {
                 name: "Washington",
                 abbreviation: "WA",
+                flag: "flags/WA.svg",
                 territory: false,
                 capital: "Olympia",
                 contiguous: true
@@ -396,6 +452,7 @@ var UsaStates = (function () {
             {
                 name: "West Virginia",
                 abbreviation: "WV",
+                flag: "flags/WV.svg",
                 territory: false,
                 capital: "Charleston",
                 contiguous: true
@@ -403,6 +460,7 @@ var UsaStates = (function () {
             {
                 name: "Wisconsin",
                 abbreviation: "WI",
+                flag: "flags/WI.svg",
                 territory: false,
                 capital: "Madison",
                 contiguous: true
@@ -410,6 +468,7 @@ var UsaStates = (function () {
             {
                 name: "Wyoming",
                 abbreviation: "WY",
+                flag: "flags/WY.svg",
                 territory: false,
                 capital: "Cheyenne",
                 contiguous: true
@@ -418,7 +477,8 @@ var UsaStates = (function () {
         this.selectorAliases = {
             abbreviation: ['a', 'abbreviations', 'abbr'],
             name: ['names', 'state', 'states', 's', 'n'],
-            capital: ['c', 'cap', 'capitals']
+            capital: ['c', 'cap', 'capitals'],
+            flag: ['f', 'flags', 'svg']
         };
         this.defaultFormat = {
             abbreviation: 'name'
@@ -427,7 +487,8 @@ var UsaStates = (function () {
         this.defaultConfig = {
             contiguousOnly: false,
             includeTerritories: false,
-            exclude: []
+            exclude: [],
+            ignoreCharacter: '$'
         };
         this.config = this.defaultConfig;
         if (configuration) {
@@ -466,18 +527,18 @@ var UsaStates = (function () {
         }
         return states;
     };
-    UsaStates.prototype.format = function (format) {
+    UsaStates.prototype.format = function (customFormat) {
         var states = [];
-        var _format = format ? this.normalizeFormat(format) : this.defaultFormat;
+        var _format = customFormat ? this.normalizeFormat(customFormat) : this.defaultFormat;
         for (var _i = 0, _a = this.states; _i < _a.length; _i++) {
             var state = _a[_i];
             var formattedState = {};
             for (var key in _format) {
                 var checkedKey = this.findSelector(key);
                 var checkedValue = this.findSelector(_format[key]);
-                if (!checkedKey && key[0] === '$')
+                if (!checkedKey && key[0] === this.config.ignoreCharacter)
                     key = key.substr(1);
-                if (!checkedValue && _format[key][0] === '$')
+                if (!checkedValue && _format[key][0] === this.config.ignoreCharacter)
                     _format[key] = _format[key].substr(1);
                 formattedState[checkedKey ? state[checkedKey] : key] = checkedValue ? state[checkedValue] : _format[key];
             }

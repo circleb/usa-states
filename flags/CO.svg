@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1800 1200">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #00205b;
+      }
+
+      .st1 {
+        fill: #fff;
+      }
+
+      .st2 {
+        fill: #bf0a30;
+      }
+
+      .st3 {
+        fill: gold;
+      }
+    </style>
+  </defs>
+  <path class="st0" d="M0,0h1800v1200H0"/>
+  <path class="st1" d="M0,400h1800v400H0"/>
+  <path class="st2" d="M1130.81,750c-82.84,204.79-316.02,303.65-520.81,220.81-204.79-82.84-303.65-316.02-220.81-520.81s316.02-303.65,520.81-220.81c100.48,40.65,180.16,120.33,220.81,220.81l-370.81,150L1130.81,750Z"/>
+  <circle class="st3" cx="760" cy="600" r="200"/>
+</svg>

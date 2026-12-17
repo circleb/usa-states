@@ -6,6 +6,7 @@ interface IStateResult {
     territory: boolean,
     capital: string,
     contiguous: boolean,
+    flag: string,
 }
 
 interface IConfiguration {
@@ -21,6 +22,7 @@ class UsaStates {
         {
             name: "Alabama",
             abbreviation: "AL",
+            flag: "flags/AL.svg",
             territory: false,
             capital: "Montgomery",
             contiguous: true
@@ -28,6 +30,7 @@ class UsaStates {
         {
             name: "Alaska",
             abbreviation: "AK",
+            flag: "flags/AK.svg",
             territory: false,
             capital: "Juneau",
             contiguous: false
@@ -35,6 +38,7 @@ class UsaStates {
         {
             name: "American Samoa",
             abbreviation: "AS",
+            flag: "flags/AS.svg",
             territory: true,
             capital: "Pago Pago",
             contiguous: false
@@ -42,6 +46,7 @@ class UsaStates {
         {
             name: "Arizona",
             abbreviation: "AZ",
+            flag: "flags/AZ.svg",
             territory: false,
             capital: "Phoenix",
             contiguous: true
@@ -49,6 +54,7 @@ class UsaStates {
         {
             name: "Arkansas",
             abbreviation: "AR",
+            flag: "flags/AR.svg",
             territory: false,
             capital: "Little Rock",
             contiguous: true
@@ -56,6 +62,7 @@ class UsaStates {
         {
             name: "California",
             abbreviation: "CA",
+            flag: "flags/CA.svg",
             territory: false,
             capital: "Sacramento",
             contiguous: true
@@ -63,6 +70,7 @@ class UsaStates {
         {
             name: "Colorado",
             abbreviation: "CO",
+            flag: "flags/CO.svg",
             territory: false,
             capital: "Denver",
             contiguous: true
@@ -70,6 +78,7 @@ class UsaStates {
         {
             name: "Connecticut",
             abbreviation: "CT",
+            flag: "flags/CT.svg",
             territory: false,
             capital: "Hartford",
             contiguous: true
@@ -77,6 +86,7 @@ class UsaStates {
         {
             name: "Delaware",
             abbreviation: "DE",
+            flag: "flags/DE.svg",
             territory: false,
             capital: "Dover",
             contiguous: true
@@ -84,6 +94,7 @@ class UsaStates {
         {
             name: "District Of Columbia",
             abbreviation: "DC",
+            flag: "flags/DC.svg",
             territory: false,
             capital: "",
             contiguous: true
@@ -91,6 +102,7 @@ class UsaStates {
         {
             name: "Federated States Of Micronesia",
             abbreviation: "FM",
+            flag: "flags/FM.svg",
             territory: true,
             capital: "Palikir",
             contiguous: false
@@ -98,6 +110,7 @@ class UsaStates {
         {
             name: "Florida",
             abbreviation: "FL",
+            flag: "flags/FL.svg",
             territory: false,
             capital: "Tallahassee",
             contiguous: true
@@ -105,6 +118,7 @@ class UsaStates {
         {
             name: "Georgia",
             abbreviation: "GA",
+            flag: "flags/GA.svg",
             territory: false,
             capital: "Atlanta",
             contiguous: true
@@ -112,6 +126,7 @@ class UsaStates {
         {
             name: "Guam",
             abbreviation: "GU",
+            flag: "flags/GU.svg",
             territory: true,
             capital: "Hagåtña",
             contiguous: false
@@ -119,6 +134,7 @@ class UsaStates {
         {
             name: "Hawaii",
             abbreviation: "HI",
+            flag: "flags/HI.svg",
             territory: false,
             capital: "Honolulu",
             contiguous: false
@@ -126,6 +142,7 @@ class UsaStates {
         {
             name: "Idaho",
             abbreviation: "ID",
+            flag: "flags/ID.svg",
             territory: false,
             capital: "Boise",
             contiguous: true
@@ -133,6 +150,7 @@ class UsaStates {
         {
             name: "Illinois",
             abbreviation: "IL",
+            flag: "flags/IL.svg",
             territory: false,
             capital: "Springfield",
             contiguous: true
@@ -140,6 +158,7 @@ class UsaStates {
         {
             name: "Indiana",
             abbreviation: "IN",
+            flag: "flags/IN.svg",
             territory: false,
             capital: "Indianapolis",
             contiguous: true
@@ -147,6 +166,7 @@ class UsaStates {
         {
             name: "Iowa",
             abbreviation: "IA",
+            flag: "flags/IA.svg",
             territory: false,
             capital: "Des Moines",
             contiguous: true
@@ -154,6 +174,7 @@ class UsaStates {
         {
             name: "Kansas",
             abbreviation: "KS",
+            flag: "flags/KS.svg",
             territory: false,
             capital: "Topeka",
             contiguous: true
@@ -161,6 +182,7 @@ class UsaStates {
         {
             name: "Kentucky",
             abbreviation: "KY",
+            flag: "flags/KY.svg",
             territory: false,
             capital: "Frankfort",
             contiguous: true
@@ -168,6 +190,7 @@ class UsaStates {
         {
             name: "Louisiana",
             abbreviation: "LA",
+            flag: "flags/LA.svg",
             territory: false,
             capital: "Baton Rouge",
             contiguous: true
@@ -175,6 +198,7 @@ class UsaStates {
         {
             name: "Maine",
             abbreviation: "ME",
+            flag: "flags/ME.svg",
             territory: false,
             capital: "Augusta",
             contiguous: true
@@ -182,6 +206,7 @@ class UsaStates {
         {
             name: "Marshall Islands",
             abbreviation: "MH",
+            flag: "flags/MH.svg",
             territory: true,
             capital: "Majuro",
             contiguous: false
@@ -189,6 +214,7 @@ class UsaStates {
         {
             name: "Maryland",
             abbreviation: "MD",
+            flag: "flags/MD.svg",
             territory: false,
             capital: "Annapolis",
             contiguous: true
@@ -196,6 +222,7 @@ class UsaStates {
         {
             name: "Massachusetts",
             abbreviation: "MA",
+            flag: "flags/MA.svg",
             territory: false,
             capital: "Boston",
             contiguous: true
@@ -203,6 +230,7 @@ class UsaStates {
         {
             name: "Michigan",
             abbreviation: "MI",
+            flag: "flags/MI.svg",
             territory: false,
             capital: "Lansing",
             contiguous: true
@@ -210,6 +238,7 @@ class UsaStates {
         {
             name: "Minnesota",
             abbreviation: "MN",
+            flag: "flags/MN.svg",
             territory: false,
             capital: "Saint Paul",
             contiguous: true
@@ -217,6 +246,7 @@ class UsaStates {
         {
             name: "Mississippi",
             abbreviation: "MS",
+            flag: "flags/MS.svg",
             territory: false,
             capital: "Jackson",
             contiguous: true
@@ -224,6 +254,7 @@ class UsaStates {
         {
             name: "Missouri",
             abbreviation: "MO",
+            flag: "flags/MO.svg",
             territory: false,
             capital: "Jefferson City",
             contiguous: true
@@ -231,6 +262,7 @@ class UsaStates {
         {
             name: "Montana",
             abbreviation: "MT",
+            flag: "flags/MT.svg",
             territory: false,
             capital: "Helena",
             contiguous: true
@@ -238,6 +270,7 @@ class UsaStates {
         {
             name: "Nebraska",
             abbreviation: "NE",
+            flag: "flags/NE.svg",
             territory: false,
             capital: "Lincoln",
             contiguous: true
@@ -245,6 +278,7 @@ class UsaStates {
         {
             name: "Nevada",
             abbreviation: "NV",
+            flag: "flags/NV.svg",
             territory: false,
             capital: "Carson City",
             contiguous: true
@@ -252,6 +286,7 @@ class UsaStates {
         {
             name: "New Hampshire",
             abbreviation: "NH",
+            flag: "flags/NH.svg",
             territory: false,
             capital: "Concord",
             contiguous: true
@@ -259,6 +294,7 @@ class UsaStates {
         {
             name: "New Jersey",
             abbreviation: "NJ",
+            flag: "flags/NJ.svg",
             territory: false,
             capital: "Trenton",
             contiguous: true
@@ -266,6 +302,7 @@ class UsaStates {
         {
             name: "New Mexico",
             abbreviation: "NM",
+            flag: "flags/NM.svg",
             territory: false,
             capital: "Santa Fe",
             contiguous: true
@@ -273,6 +310,7 @@ class UsaStates {
         {
             name: "New York",
             abbreviation: "NY",
+            flag: "flags/NY.svg",
             territory: false,
             capital: "Albany",
             contiguous: true
@@ -280,6 +318,7 @@ class UsaStates {
         {
             name: "North Carolina",
             abbreviation: "NC",
+            flag: "flags/NC.svg",
             territory: false,
             capital: "Raleigh",
             contiguous: true
@@ -287,6 +326,7 @@ class UsaStates {
         {
             name: "North Dakota",
             abbreviation: "ND",
+            flag: "flags/ND.svg",
             territory: false,
             capital: "Bismarck",
             contiguous: true
@@ -294,6 +334,7 @@ class UsaStates {
         {
             name: "Northern Mariana Islands",
             abbreviation: "MP",
+            flag: "flags/MP.svg",
             territory: true,
             capital: "Saipan",
             contiguous: false
@@ -301,6 +342,7 @@ class UsaStates {
         {
             name: "Ohio",
             abbreviation: "OH",
+            flag: "flags/OH.svg",
             territory: false,
             capital: "Columbus",
             contiguous: true
@@ -308,6 +350,7 @@ class UsaStates {
         {
             name: "Oklahoma",
             abbreviation: "OK",
+            flag: "flags/OK.svg",
             territory: false,
             capital: "Oklahoma City",
             contiguous: true
@@ -315,6 +358,7 @@ class UsaStates {
         {
             name: "Oregon",
             abbreviation: "OR",
+            flag: "flags/OR.svg",
             territory: false,
             capital: "Salem",
             contiguous: true
@@ -322,6 +366,7 @@ class UsaStates {
         {
             name: "Palau",
             abbreviation: "PW",
+            flag: "flags/PW.svg",
             territory: true,
             capital: "Ngerulmud",
             contiguous: false
@@ -329,6 +374,7 @@ class UsaStates {
         {
             name: "Pennsylvania",
             abbreviation: "PA",
+            flag: "flags/PA.svg",
             territory: false,
             capital: "Harrisburg",
             contiguous: true
@@ -336,6 +382,7 @@ class UsaStates {
         {
             name: "Puerto Rico",
             abbreviation: "PR",
+            flag: "flags/PR.svg",
             territory: true,
             capital: "San Juan",
             contiguous: false
@@ -343,6 +390,7 @@ class UsaStates {
         {
             name: "Rhode Island",
             abbreviation: "RI",
+            flag: "flags/RI.svg",
             territory: false,
             capital: "Providence",
             contiguous: true
@@ -350,6 +398,7 @@ class UsaStates {
         {
             name: "South Carolina",
             abbreviation: "SC",
+            flag: "flags/SC.svg",
             territory: false,
             capital: "Columbia",
             contiguous: true
@@ -357,6 +406,7 @@ class UsaStates {
         {
             name: "South Dakota",
             abbreviation: "SD",
+            flag: "flags/SD.svg",
             territory: false,
             capital: "Pierre",
             contiguous: true
@@ -364,6 +414,7 @@ class UsaStates {
         {
             name: "Tennessee",
             abbreviation: "TN",
+            flag: "flags/TN.svg",
             territory: false,
             capital: "Nashville",
             contiguous: true
@@ -371,6 +422,7 @@ class UsaStates {
         {
             name: "Texas",
             abbreviation: "TX",
+            flag: "flags/TX.svg",
             territory: false,
             capital: "Austin",
             contiguous: true
@@ -378,6 +430,7 @@ class UsaStates {
         {
             name: "Utah",
             abbreviation: "UT",
+            flag: "flags/UT.svg",
             territory: false,
             capital: "Salt Lake City",
             contiguous: true
@@ -385,6 +438,7 @@ class UsaStates {
         {
             name: "Vermont",
             abbreviation: "VT",
+            flag: "flags/VT.svg",
             territory: false,
             capital: "Montpelier",
             contiguous: true
@@ -392,6 +446,7 @@ class UsaStates {
         {
             name: "Virgin Islands",
             abbreviation: "VI",
+            flag: "flags/VI.svg",
             territory: true,
             capital: "Charlotte Amalie",
             contiguous: false
@@ -399,6 +454,7 @@ class UsaStates {
         {
             name: "Virginia",
             abbreviation: "VA",
+            flag: "flags/VA.svg",
             territory: false,
             capital: "Richmond",
             contiguous: true
@@ -406,6 +462,7 @@ class UsaStates {
         {
             name: "Washington",
             abbreviation: "WA",
+            flag: "flags/WA.svg",
             territory: false,
             capital: "Olympia",
             contiguous: true
@@ -413,6 +470,7 @@ class UsaStates {
         {
             name: "West Virginia",
             abbreviation: "WV",
+            flag: "flags/WV.svg",
             territory: false,
             capital: "Charleston",
             contiguous: true
@@ -420,6 +478,7 @@ class UsaStates {
         {
             name: "Wisconsin",
             abbreviation: "WI",
+            flag: "flags/WI.svg",
             territory: false,
             capital: "Madison",
             contiguous: true
@@ -427,6 +486,7 @@ class UsaStates {
         {
             name: "Wyoming",
             abbreviation: "WY",
+            flag: "flags/WY.svg",
             territory: false,
             capital: "Cheyenne",
             contiguous: true
@@ -438,7 +498,8 @@ class UsaStates {
     private selectorAliases: any = {
         abbreviation: ['a', 'abbreviations', 'abbr'],
         name: ['names', 'state', 'states', 's', 'n'],
-        capital: ['c', 'cap', 'capitals']
+        capital: ['c', 'cap', 'capitals'],
+        flag: ['f', 'flags', 'svg']
     }
     private aliasKeys: string[];
 

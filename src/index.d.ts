@@ -17,6 +17,7 @@ declare namespace UsaStates {
         territory: boolean,
         capital: string,
         contiguous: boolean,
+        flag: string,
     }
 
     export interface IConfiguration {
